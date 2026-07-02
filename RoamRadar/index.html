@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoamRadar</title>
+    <link rel="stylesheet" href="assets/stylesheets/main.css">
+   <script src="assets/javascripts/country.js" defer></script>
+   <script src="assets/javascripts/photos.js" defer></script> 
+   <script src="assets/javascripts/news.js"></script>
+   
+
+   <!-- Google Fonts -->
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amita:wght@400;700&family=Khand:wght@300;400;500;600;700&family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+   <script src="https://kit.fontawesome.com/59d9b3ed6b.js" crossorigin="anonymous"></script> 
+</head>
+<body>
+    <header>
+        <nav>
+            <div id="icon">
+                <img src="assets/images/logo_main.jpg" alt="RoamRadar Icon">
+            </div>
+
+            <div id="links" class="orbitron-font">
+            <a href="#main-pic">Home</a>
+            <a href="#content">Explore</a>
+            <a href="#news">News</a>
+            <a href="#gallery">Gallery</a>
+            </div>
+
+            <div id="info">
+                <a href="#">About Us</a>
+                <a href="#">Contact</a>
+               <button>Sign In</button>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div id="main-pic">
+        <div id="search">
+            <input id="place" type="text" placeholder="  Search country names...">
+            <button id="search-button"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+        </div>
+
+        <div id="content">
+            <h3 id="heading" class="khand-light ">TRAVEL FAR EMOUGH , YOU MEET YOURSELF.</h3>
+
+            <p id="output"></p>
+            <div id="details">
+                <div class="child" >
+                    <h3>Global Insights</h3>
+                    <h2 id="country-name" class="amita-bold"></h2>
+                    <img src="" alt="" id="flag">
+                    <h3>Coat of Arms</h3>
+                    <img src="" alt="" id="coa">
+                    <div id="facts">
+                        <h3>Quick Facts</h3>
+                        <div id="fact"></div>
+                    </div>
+                </div>
+            
+                <div class="child" id="child2">
+                    <div>
+                        <h2 ID="information">Quick Snapshot</h2>
+                    <div id="result">
+                    
+                    </div>
+                    </div>
+                    
+                    <iframe src="" frameborder="0" id="map"></iframe>
+                </div>
+
+                <div class="child" id="gallery">
+                    <h3>Cultural & Visual Representation</h3>
+                    <div id="images">
+                        
+                    </div>
+                </div>
+                
+            </div>
+
+            <h3  id="local" class="khand-light ">LATEST LOCAL NEWS</h3>
+            <div id="news">
+                
+            </div>
+            </div>
+       
+
+
+    </main>
+    <footer>
+        <hr>
+        <p>© 2024 RoamRadar. All rights reserved.</p>
+    </footer>
+    
+</body>
+</html>
